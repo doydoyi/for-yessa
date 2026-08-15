@@ -136,7 +136,7 @@
     <a class="btn btn-primary" id="fix-date-btn"
        href="sms:+639683306573"
        target="_blank">
-      Send it my way 📅
+      Click to send a text 📅
     </a>
   </div>
 </div>
@@ -255,7 +255,7 @@ function buildFinalMessage() {
 
   document.getElementById('final-summary').textContent = `Coffee • ${when}`;
 
-  const msg = `Hey Raphael! Coffee sounds great — let's do ${when}! ☕`;
+  const msg = `Hii! I'm free on ${when}, we can have coffee then :) ☕`;
   const link = document.getElementById('fix-date-btn');
   link.href = `sms:${MY_NUMBER}?&body=${encodeURIComponent(msg)}`;
 }
